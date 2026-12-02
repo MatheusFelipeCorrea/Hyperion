@@ -61,7 +61,7 @@ jobs:
 
       - name: Setup Node
         if: steps.detect.outputs.manager != 'python' && steps.detect.outputs.manager != 'unknown'
-        uses: actions/setup-node@v5
+        uses: actions/setup-node@v6
         with:
           node-version: "22"
 
